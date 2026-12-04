@@ -1,4 +1,4 @@
-Draft IQ NBA Archive • release 1
+Draft IQ NBA Archive • historical roster and signature modes
 Coverage: 1976–77 through 2021–22, regular season only. No affiliation with the NBA or any athlete.
 Historical team-season rows: FiveThirtyEight, NBA RAPTOR historical_RAPTOR_by_team.csv, under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
 https://github.com/fivethirtyeight/data/tree/f19a61d5b46270caa91deb0e2407020cdcf538e9/nba-raptor
@@ -8,4 +8,9 @@ Positions and identity crosswalk: Wikidata contributors, CC0 https://www.wikidat
 Query: SELECT ?p ?bref ?position WHERE { ?p wdt:P2685 ?bref; wdt:P413 ?position . }
 Snapshot 4 December 2026. Source positions and coverage can change. The player ID and Wikidata QID are in each archive record. No player photos, endorsements, third-party game ratings or logos.
 3515 playable records from 3588 distinct players with positive minutes. Players without a unique identity match and one of the five supported positions are excluded. The archive is not a current or complete all-time roster.
+Adaptive Duel and Mystery Draft use all 3,515 archive players. NBA MVP winners cover all 46 seasons in this window. Defensive Player of the Year winners cover all 40 awards from 1982–83 through 2021–22. Each winner was resolved from the award table to a Wikidata identity. Award prompts and negatives apply only to the specified period.
+Franchise Lockout includes 2,344 archive players whose English Wikipedia regular-season rows reconcile to the published career games total and whose season/franchise pairs within the archive agree with FiveThirtyEight. Picks lock the franchise with the most NBA regular-season appearances through 2021–22, including documented earlier NBA seasons. Postseason, ABA and later seasons are excluded. The lock uses total minutes to resolve tied games counts when minutes are available for all tied clubs, then stable franchise ID. Unresolved histories are excluded from this mode.
+Historical team names map to the same franchise across relocations. Charlotte retains the original Charlotte Hornets and Bobcats history. New Orleans Hornets/Pelicans counts start in 2002–03. https://www.nba.com/hornets/charlotte-hornets-name-returns-carolinas
+Appearance and award tables adapted by Draft IQ from English Wikipedia contributors under Creative Commons Attribution-ShareAlike 4.0 International: https://creativecommons.org/licenses/by-sa/4.0/
+Per-player and award revision credits: nba-history-credits.txt (in this same directory).
 Simulation coefficients are original playtest estimates from average minutes in the strongest consecutive three-season window and position, or a shorter window when necessary. Role tendencies are game defaults. These are not observed shooting or defensive statistics.
