@@ -1,4 +1,7 @@
-Draft IQ NBA Archive • historical roster and signature modes
+Draft IQ NBA Archive • 2026–27 edition
+Recent seasons and updated player and franchise records are documented in recent-sources.txt in this directory. The December 4, 2026 snapshot adds the 2022–23 through 2026–27 seasons. Original archive records and their sources follow.
+
+Original 2022 edition
 Coverage: 1976–77 through 2021–22, regular season only. No affiliation with the NBA or any athlete.
 Historical team-season rows: FiveThirtyEight, NBA RAPTOR historical_RAPTOR_by_team.csv, under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
 https://github.com/fivethirtyeight/data/tree/f19a61d5b46270caa91deb0e2407020cdcf538e9/nba-raptor
