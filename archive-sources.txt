@@ -1,0 +1,11 @@
+Draft IQ NBA Archive • release 1
+Coverage: 1976–77 through 2021–22, regular season only. No affiliation with the NBA or any athlete.
+Historical team-season rows: FiveThirtyEight, NBA RAPTOR historical_RAPTOR_by_team.csv, under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
+https://github.com/fivethirtyeight/data/tree/f19a61d5b46270caa91deb0e2407020cdcf538e9/nba-raptor
+Source SHA-256 61db6d4a99b72ecd018c5504816d5885d9b9d5215725e8b5e59799730a6b985d
+Adaptations by Draft IQ: select regular-season rows with positive recorded minutes, aggregate season minutes and team labels, keep unique cross-source identity/position matches. A season uses its ending year. The earliest observed season is not a debut. Team abbreviations refer to the source-era team, not a franchise lineage.
+Positions and identity crosswalk: Wikidata contributors, CC0 https://www.wikidata.org/wiki/Wikidata:Copyright
+Query: SELECT ?p ?bref ?position WHERE { ?p wdt:P2685 ?bref; wdt:P413 ?position . }
+Snapshot 4 December 2026. Source positions and coverage can change. The player ID and Wikidata QID are in each archive record. No player photos, endorsements, third-party game ratings or logos.
+3515 playable records from 3588 distinct players with positive minutes. Players without a unique identity match and one of the five supported positions are excluded. The archive is not a current or complete all-time roster.
+Simulation coefficients are original playtest estimates from average minutes in the strongest consecutive three-season window and position, or a shorter window when necessary. Role tendencies are game defaults. These are not observed shooting or defensive statistics.
