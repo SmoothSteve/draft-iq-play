@@ -1,0 +1,29 @@
+Draft IQ player ratings | era-peak-v1 | 6 December 2026
+
+New NBA drafts use the strongest observed consecutive three-season NBA regular-season stretch for each player. The same window supplies overall, individual skills and shot tendencies. Each archive profile shows that window, games and per-game averages. Career and team trivia keep their original factual coverage.
+
+Selection
+Use NBA seasons only, including pre-1976 seasons for rostered players. Compare all windows of three consecutive completed seasons with recorded playing time. If none exist, use the longest available consecutive window of two or one. A missing season breaks a streak. Use the partial 2026–27 season only for players without a completed NBA season. Short careers and limited minutes are marked. There are no individual player overrides in this edition.
+
+Compare players within their own league season. Scale counting stats to estimated production per 100 possessions using team pace, weighting trades by minutes for each team. A recorded multi-team total supplies the player's stats once. Years without recorded pace and the partial debut season use per-minute production standardised against peers from that same season. Compare shooting efficiency with the contemporary league and weight its reference distribution by attempts. Small samples shrink toward the league reference. Overall regresses further toward reserve level on limited minutes.
+
+Combine standardised scoring volume, true shooting, assists, rebounds, steals, blocks and ball security, with a small position-specific adjustment. Compare that result with the same season's rotation players. Availability contributes up to two points and shortened schedules adjust the minutes exposure. Window selection combines a capped minutes-weighted mean (65%) and an equal-season mean (35%). Break ties in favour of the earlier window. Compress the top of the scale before rounding. Ratings are original game estimates.
+
+Attributes use position-independent statistical evidence from that window. Blocks are the main evidence for rim protection. Midrange and interior scoring use available shot-distance splits; earlier seasons use two-point and free-throw proxies. Three-point estimates use made-shot frequency and attempt-adjusted accuracy. Missing stat categories provide no evidence. Athleticism, consistency and clutch stay at a neutral 75 pending better measurements. Defensive estimates describe box-score evidence and cannot measure every contest or off-ball assignment.
+
+Data and attribution
+Sumitro Datta, NBA Stats (1947-present), regular-season NBA player totals, shooting and team summaries, original compilation from Basketball Reference. The dataset is published as CC0. Ratings use the completed seasons from these files. Frozen revision 2193619c0ebb671b8a3ce495edfbeaa666726e5c, dated 1 December 2026.
+https://www.kaggle.com/datasets/sumitrodatta/nba-aba-baa-stats
+https://github.com/sumitrodatta/bball-reference-datasets/tree/2193619c0ebb671b8a3ce495edfbeaa666726e5c/Data
+https://creativecommons.org/publicdomain/zero/1.0/
+
+BoxScore Lab, boxscorelab.com, data through December 4, 2026, build 20261204T1200. The partial 2026–27 player season totals are adapted under CC BY 4.0.
+https://boxscorelab.com/downloads/
+https://creativecommons.org/licenses/by/4.0/
+
+Source file SHA-256 digests
+Player Totals.csv 8b8233f6af13e0bfb11dc48a3e71363bdd9c97c62a1548038f1f8995390c41ac
+Team Summaries.csv 138260a4d806301ec1bb28ca0b89e61f805518f8abc465ca0f077882ff0c0663
+Player Shooting.csv baa406a8f31ecbd55cb6c3b9bfd2060bde43ff8578ea67b897fd7be7d3ebb036
+2026-27-player-season-totals.csv 7520058d3afee54c3e2f5a7a15a7290a1f13de0289a7d90ecdddf5dfb53040f8
+

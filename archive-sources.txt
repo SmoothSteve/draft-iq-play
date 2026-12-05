@@ -1,4 +1,5 @@
 Draft IQ NBA Archive • 2026–27 edition
+Current NBA simulation ratings and their sources are documented in rating-method.txt. The minutes-based estimates below apply to earlier saved editions.
 Recent seasons and updated player and franchise records are documented in recent-sources.txt in this directory. The December 4, 2026 snapshot adds the 2022–23 through 2026–27 seasons. Original archive records and their sources follow.
 
 Original 2022 edition
