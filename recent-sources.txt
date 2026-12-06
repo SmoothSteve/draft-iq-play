@@ -1,3 +1,5 @@
+Single-season trivia uses Sumitro Datta’s Player Totals.csv at the revision and digest in rating-method.txt. Qualifying seasons run from 1976–77 through 2025–26 and require at least 41 regular-season games. Thresholds use totals divided by games before rounding, combining all trade stints.
+
 Draft IQ NBA expansion | snapshot 2026-12-04 | roster nba-v2
 BoxScore Lab, boxscorelab.com, data through December 4, 2026. Build 20261204T1200.
 Player season totals 2022-23 through 2026-27, adapted under CC BY 4.0.
