@@ -2,6 +2,10 @@ Draft IQ NBA Archive • 2026–27 edition
 Current NBA simulation ratings and their sources are documented in rating-method.txt. The minutes-based estimates below apply to earlier saved editions.
 Recent seasons and updated player and franchise records are documented in recent-sources.txt in this directory. The December 4, 2026 snapshot adds the 2022–23 through 2026–27 seasons. Original archive records and their sources follow.
 
+Courtside Adaptive Duel (courtside-v1)
+Draft IQ derived the draft, honour and NBA franchise appearance facts from Sumitro Datta’s NBA Stats (1947-present), CC0, frozen revision 2193619c0ebb671b8a3ce495edfbeaa666726e5c. Source tables: Draft Pick History, End of Season Teams, Player Award Shares, All-Star Selections, Player Career Info and Player Totals. The published honours window is 1976–77 through 2024–25, draft selections cover 1976 through 2026, and team counts and qualifying single seasons cover 1976–77 through 2025–26. Relocations count once. Debut franchise is established only when a single NBA team is documented in the verified first season. Mixed or missing debut records do not cost an attempt on an unresolved condition.
+https://github.com/sumitrodatta/bball-reference-datasets/tree/2193619c0ebb671b8a3ce495edfbeaa666726e5c/Data
+
 Original 2022 edition
 Coverage: 1976–77 through 2021–22, regular season only. No affiliation with the NBA or any athlete.
 Historical team-season rows: FiveThirtyEight, NBA RAPTOR historical_RAPTOR_by_team.csv, under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/).
